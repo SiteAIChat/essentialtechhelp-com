@@ -1,0 +1,40 @@
+---
+const { items = [] } = Astro.props;
+---
+
+<footer class="bg-foreground text-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+      <div>
+        <img
+          src="https://essentialtechhelp.com/wp-content/uploads/2023/01/Essential-Tech-Help-Logo-500-%C3%97-150-px.png"
+          alt="Essential Tech Help"
+          class="h-10 w-auto brightness-0 invert mb-4"
+        />
+        <p class="text-gray-400 text-sm leading-relaxed">
+          Focus on Building Your Business and let us deal with the necessary but often time consuming tech related hassles.
+        </p>
+      </div>
+      <div>
+        <h4 class="text-sm font-semibold uppercase tracking-wider text-gray-400 mb-4">Services</h4>
+        <ul class="space-y-3">
+          <li><a href="#security" class="text-gray-300 hover:text-white transition-colors text-sm">Cyber Security</a></li>
+          <li><a href="#backup" class="text-gray-300 hover:text-white transition-colors text-sm">Offsite Backup</a></li>
+          <li><a href="#services" class="text-gray-300 hover:text-white transition-colors text-sm">Tech Support</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="text-sm font-semibold uppercase tracking-wider text-gray-400 mb-4">Get in Touch</h4>
+        <a
+          href="#contact"
+          class="inline-flex items-center px-6 py-3 rounded-full bg-gradient-to-r from-primary to-secondary text-white text-sm font-semibold hover:shadow-lg hover:shadow-primary/25 transition-all duration-300"
+        >
+          Book A Call
+        </a>
+      </div>
+    </div>
+    <div class="border-t border-gray-700 mt-12 pt-8 text-center">
+      <p class="text-gray-500 text-sm">&copy; {new Date().getFullYear()} Essential Tech Help. All rights reserved.</p>
+    </div>
+  </div>
+</footer>

@@ -1,0 +1,55 @@
+---
+const { items = [] } = Astro.props;
+---
+
+<section class="relative min-h-screen flex items-center overflow-hidden pt-20">
+  <div class="absolute inset-0 bg-gradient-to-br from-primary/5 via-white to-secondary/5"></div>
+  <div class="absolute top-20 right-0 w-96 h-96 bg-primary/10 rounded-full blur-3xl"></div>
+  <div class="absolute bottom-0 left-0 w-80 h-80 bg-secondary/10 rounded-full blur-3xl"></div>
+
+  <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-32">
+    <div class="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+      <div class="order-2 lg:order-1">
+        <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary/10 text-primary text-sm font-medium mb-8">
+          <span class="w-2 h-2 bg-primary rounded-full animate-pulse"></span>
+          Small Business IT Solutions
+        </div>
+        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight tracking-tight text-foreground mb-6">
+          Don't let complex technical hurdles keep you from
+          <span class="bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent"> success</span>
+        </h1>
+        <p class="text-lg text-foreground/60 leading-relaxed mb-10 max-w-lg">
+          Focus on Building Your Business and let us deal with the necessary but often time consuming tech related hassles that come with doing business in today's fast paced world.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4">
+          <a
+            href="#contact"
+            class="inline-flex items-center justify-center px-8 py-4 rounded-full bg-gradient-to-r from-primary to-secondary text-white font-semibold text-base hover:shadow-xl hover:shadow-primary/30 transition-all duration-300 hover:-translate-y-1"
+          >
+            GET STARTED
+          </a>
+          <a
+            href="#contact"
+            class="inline-flex items-center justify-center px-8 py-4 rounded-full border-2 border-foreground/15 text-foreground font-semibold text-base hover:border-primary hover:text-primary transition-all duration-300"
+          >
+            Book A Call
+            <svg class="ml-2 w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+            </svg>
+          </a>
+        </div>
+      </div>
+      <div class="order-1 lg:order-2 flex justify-center">
+        <div class="relative">
+          <div class="absolute inset-0 bg-gradient-to-br from-primary to-secondary rounded-3xl rotate-6 opacity-20 blur-sm"></div>
+          <img
+            src="https://essentialtechhelp.com/wp-content/uploads/2023/01/computer.png"
+            alt=""
+            class="relative w-full max-w-md lg:max-w-lg drop-shadow-2xl"
+            loading="eager"
+          />
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

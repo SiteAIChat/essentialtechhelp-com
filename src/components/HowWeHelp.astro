@@ -1,0 +1,58 @@
+---
+const { items = [] } = Astro.props;
+---
+
+<section id="services" class="relative py-24 lg:py-32 overflow-hidden">
+  <div class="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-3xl h-px bg-gradient-to-r from-transparent via-primary/20 to-transparent"></div>
+
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center max-w-3xl mx-auto mb-20">
+      <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground mb-6">
+        How Does Essential Tech
+        <span class="bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent"> Help?</span>
+      </h2>
+      <h5 class="text-xl font-semibold text-foreground/80 mb-4">Pay only for what You need When You need iT</h5>
+      <p class="text-foreground/60 leading-relaxed">
+        Lets face it as a small business owner you probably have better things to worry about than the tech that you need to run your business. Honestly you probably only care about two things: Is it Effectively being used and is it Efficiently being delivered. There is nothing worse in your mind than paying too much for tech when all you really need are the Essentials.
+      </p>
+      <p class="text-foreground/60 leading-relaxed mt-4">
+        Thats why we think our Essential Tech Support Service is the perfect fit for small businesses just like yours. We cover the essentials you need at an affordable monthly rate and provide you with the support you need when you need it.
+      </p>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-8">
+      <div class="group relative bg-white rounded-2xl p-8 border border-gray-100 hover:border-primary/20 hover:shadow-2xl hover:shadow-primary/5 transition-all duration-500 hover:-translate-y-2">
+        <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-primary/10 to-primary/5 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
+          <img src="https://essentialtechhelp.com/wp-content/uploads/2023/01/003-web-programming.png" alt="" class="w-10 h-10" loading="lazy" />
+        </div>
+        <h3 class="text-xl font-bold text-foreground mb-3">SECURITY</h3>
+        <p class="text-foreground/60 text-sm leading-relaxed">
+          Comprehensive cyber security solutions to protect your business from threats and keep your data safe.
+        </p>
+        <div class="absolute bottom-0 left-8 right-8 h-1 bg-gradient-to-r from-primary to-secondary rounded-t-full scale-x-0 group-hover:scale-x-100 transition-transform duration-500"></div>
+      </div>
+
+      <div class="group relative bg-white rounded-2xl p-8 border border-gray-100 hover:border-secondary/20 hover:shadow-2xl hover:shadow-secondary/5 transition-all duration-500 hover:-translate-y-2">
+        <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-secondary/10 to-secondary/5 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
+          <img src="https://essentialtechhelp.com/wp-content/uploads/2023/01/004-rocket.png" alt="" class="w-10 h-10" loading="lazy" />
+        </div>
+        <h3 class="text-xl font-bold text-foreground mb-3">BACKUP</h3>
+        <p class="text-foreground/60 text-sm leading-relaxed">
+          Reliable offsite backup solutions ensuring your important data is always protected and recoverable.
+        </p>
+        <div class="absolute bottom-0 left-8 right-8 h-1 bg-gradient-to-r from-secondary to-primary rounded-t-full scale-x-0 group-hover:scale-x-100 transition-transform duration-500"></div>
+      </div>
+
+      <div class="group relative bg-white rounded-2xl p-8 border border-gray-100 hover:border-primary/20 hover:shadow-2xl hover:shadow-primary/5 transition-all duration-500 hover:-translate-y-2">
+        <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-primary/10 to-secondary/10 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
+          <img src="https://essentialtechhelp.com/wp-content/uploads/2023/01/005-goals.png" alt="" class="w-10 h-10" loading="lazy" />
+        </div>
+        <h3 class="text-xl font-bold text-foreground mb-3">SUPPORT</h3>
+        <p class="text-foreground/60 text-sm leading-relaxed">
+          On-demand helpdesk support to keep your business running smoothly whenever you need it.
+        </p>
+        <div class="absolute bottom-0 left-8 right-8 h-1 bg-gradient-to-r from-primary to-secondary rounded-t-full scale-x-0 group-hover:scale-x-100 transition-transform duration-500"></div>
+      </div>
+    </div>
+  </div>
+</section>
